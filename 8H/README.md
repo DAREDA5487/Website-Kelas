@@ -148,7 +148,8 @@ Website ini kompatibel dengan:
 ## Lisensi
 
 Project ini dibuat untuk keperluan edukasi dan dapat digunakan secara bebas.
+Project ini dibuat oleh DAREDA5487 AKA Fender
 
 ---
 
-**Dibuat dengan ❤️ untuk Kelas 8H**
+**Dibuat dengan ❤️ untuk Kelas anda**
